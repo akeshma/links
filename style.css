@@ -96,3 +96,12 @@ body, a, button { touch-action: pan-y; -webkit-tap-highlight-color: transparent;
 .page { padding-top: max(24px, env(safe-area-inset-top)); padding-bottom: max(32px, env(safe-area-inset-bottom)); }
 @media (min-width: 768px) { .page { padding-top: 72px; } }
 button { font-size: 16px; }
+
+/* Line up platform names: one shared column sized to the longest name, text ends on the same line */
+.socials { display: grid; grid-template-columns: auto auto minmax(0, 1fr); }
+.socials .btn { display: grid; grid-template-columns: subgrid; grid-column: 1 / -1; column-gap: 14px; }
+.socials .btn .label { text-align: end; }
+.socials .btn .handle { margin-inline-start: 0; text-align: end; justify-self: end; max-width: 100%; }
+@supports not (grid-template-columns: subgrid) {
+  .socials .btn { grid-template-columns: 24px 5.2em minmax(0, 1fr); }
+}
