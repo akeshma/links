@@ -76,7 +76,7 @@ shareBtn.addEventListener("click", async () => {
   } catch {}
 });
 
-(window.AKL_DATA ? Promise.resolve(window.AKL_DATA) : fetch("links.json", { cache: "no-cache" }).then(r => r.json()))
+(window.AKL_DATA ? Promise.resolve(window.AKL_DATA) : fetch("links.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()))
   .then(render)
   .catch(err => {
     document.getElementById("links").textContent = "تعذر تحميل الروابط. تأكد من صحة ملف links.json";

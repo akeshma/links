@@ -1,6 +1,7 @@
 /* AkeshLab links page. Colours and fonts come from brand/tokens.css */
 * { box-sizing: border-box; }
-html, body { margin: 0; }
+html, body { margin: 0; max-width: 100%; overflow-x: hidden; }
+img, svg { max-width: 100%; }
 body {
   min-height: 100vh;
   background: var(--akl-navy);
@@ -13,6 +14,7 @@ body {
   color: var(--akl-green); opacity: .28; pointer-events: none; z-index: 0;
 }
 .page {
+  overflow-wrap: anywhere;
   position: relative; z-index: 1;
   width: 100%; max-width: 520px; margin: 0 auto;
   padding: 44px 18px 48px; text-align: center;
@@ -76,5 +78,14 @@ body {
   .page { padding-top: 72px; }
   .circuit { opacity: .4; }
 }
-@media (max-width: 480px) { .circuit { opacity: .16; } }
+@media (max-width: 480px) {
+  .circuit { opacity: .16; }
+  .page { padding: 24px 14px 32px; }
+  .logo { max-width: 320px; }
+  .bio { margin: 16px 0 20px; font-size: 15px; line-height: 1.8; }
+  .socials, .links { gap: 10px; }
+  .btn { min-height: 54px; padding: 10px 16px; }
+  .heading { margin-top: 16px; }
+  .foot { margin-top: 26px; }
+}
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
