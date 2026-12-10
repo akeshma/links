@@ -89,3 +89,10 @@ body {
   .foot { margin-top: 26px; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* App-like on phones: no pinch/double-tap zoom, no text auto-resize, no rubber-band sideways */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; touch-action: pan-y; overscroll-behavior: none; }
+body, a, button { touch-action: pan-y; -webkit-tap-highlight-color: transparent; }
+.page { padding-top: max(24px, env(safe-area-inset-top)); padding-bottom: max(32px, env(safe-area-inset-bottom)); }
+@media (min-width: 768px) { .page { padding-top: 72px; } }
+button { font-size: 16px; }

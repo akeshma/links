@@ -82,3 +82,13 @@ shareBtn.addEventListener("click", async () => {
     document.getElementById("links").textContent = "تعذر تحميل الروابط. تأكد من صحة ملف links.json";
     console.error(err);
   });
+
+// Keep the page fixed like an app: block pinch-zoom and double-tap zoom (iOS Safari ignores user-scalable=no).
+["gesturestart", "gesturechange", "gestureend"].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
+document.addEventListener("touchmove", e => { if (e.touches.length > 1) e.preventDefault(); }, { passive: false });
+let lastTouch = 0;
+document.addEventListener("touchend", e => {
+  const now = Date.now();
+  if (now - lastTouch < 300 && !e.target.closest("a, button")) e.preventDefault();
+  lastTouch = now;
+}, { passive: false });
