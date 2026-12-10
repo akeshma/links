@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c2230"/><stop offset="1" stop-color="#0b0d12"/></linearGradient></defs>
+  <circle cx="128" cy="128" r="128" fill="url(#g)"/>
+  <circle cx="128" cy="128" r="112" fill="none" stroke="#f5c518" stroke-width="4" stroke-dasharray="10 8"/>
+  <path d="M138 44 92 132h34l-10 80 50-98h-36z" fill="#f5c518" opacity=".18"/>
+  <text x="128" y="150" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="800" font-size="76" fill="#f2f4f8" letter-spacing="-2">A<tspan fill="#f5c518">L</tspan></text>
+  <text x="128" y="186" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-weight="600" font-size="22" fill="#9aa3b5" letter-spacing="3">AKESHLAB</text>
+</svg>
