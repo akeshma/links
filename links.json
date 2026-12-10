@@ -1,0 +1,22 @@
+{
+  "name": "ElectroService | الكتروسيرفس",
+  "bio": "صيانة وأكثر...",
+  "avatar": "assets/logo.png",
+  "accent": "#f5c518",
+
+  "links": [
+    {
+      "title": "محاكي استقرارية الشبكة",
+      "subtitle": "محاكاة تردد الشبكة 60 هرتز",
+      "url": "https://akeshma.github.io/",
+      "image": "assets/grid-simulator.png"
+    }
+  ],
+
+  "socials": [
+    { "platform": "tiktok",    "url": "https://www.tiktok.com/@electro_service" },
+    { "platform": "instagram", "url": "https://www.instagram.com/electro_ser" },
+    { "platform": "x",         "url": "https://x.com/Electro_Servic0" },
+    { "platform": "youtube",   "url": "https://www.youtube.com/" }
+  ]
+}
