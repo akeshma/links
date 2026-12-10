@@ -1,9 +1,23 @@
 {
-  "name": "AkeshLab",
-  "bio": "صيانة وأكثر...",
-  "avatar": "assets/logo.svg",
-  "accent": "#f5c518",
+  "logo": "assets/logo/logo-horizontal-on-dark.svg",
+  "logo_alt": "AkeshLab — مختبر م. موسى العكش",
+
+  "bio": [
+    "هندسة القوى الكهربائية والإلكترونيات ⚡",
+    "إنترنت الأشياء IoT 🌐",
+    "تجارب وإصلاح أعطال 🛠️"
+  ],
+  "bio_en": "Power • Electronics • Arduino • ESP32 🔧",
+
+  "socials": [
+    { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@electroservice" },
+    { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/electro_service0/" },
+    { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@electro_service00" },
+    { "platform": "x",         "label": "إكس",      "url": "https://x.com/Electro_Servic0" }
+  ],
+
   "links": [
+    { "heading": "مشاريع وأدوات" },
     {
       "title": "محاكي استقرارية الشبكة",
       "subtitle": "محاكاة تردد الشبكة 60 هرتز",
@@ -11,22 +25,7 @@
       "image": "assets/grid-simulator.png"
     }
   ],
-  "socials": [
-    {
-      "platform": "tiktok",
-      "url": "https://www.tiktok.com/@electro_service00"
-    },
-    {
-      "platform": "instagram",
-      "url": "https://www.instagram.com/electro_service0/"
-    },
-    {
-      "platform": "x",
-      "url": "https://x.com/Electro_Servic0"
-    },
-    {
-      "platform": "youtube",
-      "url": "https://www.youtube.com/@electroservice"
-    }
-  ]
+
+  "slogan": "من النظرية إلى التجربة",
+  "slogan_en": "From Theory to Practice · AkeshLab"
 }

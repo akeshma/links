@@ -1,0 +1,29 @@
+/* AkeshLab brand tokens — v1.0 (2026-12-10). Source: AkeshLab Brand Guidelines v1.1 */
+@import url("../assets/fonts/fonts.css");
+
+:root {
+  /* Core colours */
+  --akl-navy:        #0B1220;  /* main background (dark) / "Akesh" + flask on light */
+  --akl-yellow:      #FFC107;  /* bolt, highlights, primary buttons */
+  --akl-green:       #16A34A;  /* "Lab", circuit traces, success */
+  --akl-green-dark:  #0F7A35;  /* green ON yellow backgrounds only */
+  --akl-light:       #F4F6F8;  /* light background */
+  --akl-white:       #FFFFFF;
+
+  /* Supporting neutrals (from banners/templates) */
+  --akl-navy-2:      #121B2E;  /* cards on navy */
+  --akl-line:        #2A3550;  /* borders / dividers on navy */
+  --akl-muted:       #8A94A8;  /* secondary text on navy */
+  --akl-muted-2:     #55607A;  /* placeholder / disabled */
+
+  /* Typography */
+  --akl-font-brand:  "Righteous", system-ui, sans-serif;            /* English headings / wordmark-like text */
+  --akl-font-arabic: "Cairo", "Tahoma", system-ui, sans-serif;      /* Arabic (use weight 700 for headings) */
+  --akl-font-body:   "Inter", "Cairo", system-ui, sans-serif;       /* body text, buttons, tagline */
+
+  /* Shape */
+  --akl-radius-sm: 10px;
+  --akl-radius:    16px;
+  --akl-radius-pill: 999px;
+  --akl-shadow: 0 8px 24px rgba(0, 0, 0, .35);
+}

@@ -1,4 +1,4 @@
-# صفحة الروابط | Bio links
+# AkeshLab | صفحة الروابط
 
 الموقع: https://akeshma.github.io/links/
 
@@ -8,8 +8,8 @@
 2. اضغط أيقونة القلم ✏️ (Edit).
 3. عدّل ثم اضغط **Commit changes**. تظهر التغييرات على الموقع خلال دقيقة تقريباً.
 
-### إضافة رابط جديد
-انسخ هذا داخل قائمة `"links"` (وضع فاصلة `,` بين كل رابط والذي بعده):
+### إضافة رابط جديد (مثل محاكي الشبكة)
+انسخ هذا داخل قائمة `"links"` (ضع فاصلة `,` بين كل رابط والذي بعده):
 
 ```json
 { "title": "اسم الرابط", "subtitle": "وصف قصير (اختياري)", "url": "https://example.com" }
@@ -20,16 +20,21 @@
 - عنوان فاصل بين الروابط: `{ "heading": "خدماتنا" }`
 
 ### إضافة حساب تواصل اجتماعي
-داخل قائمة `"socials"`:
+داخل قائمة `"socials"` (تظهر كأزرار كبيرة أعلى الصفحة):
 
 ```json
-{ "platform": "whatsapp", "url": "https://wa.me/9665XXXXXXXX" }
+{ "platform": "whatsapp", "label": "واتساب", "url": "https://wa.me/9665XXXXXXXX", "handle": "تواصل معنا" }
 ```
 
-أسماء المنصات المدعومة: `tiktok`, `instagram`, `x`, `youtube`, `facebook`, `whatsapp`, `telegram`, `snapchat`, `github`, `email` (استخدم `mailto:you@example.com`), `phone` (استخدم `tel:+966...`). أي اسم موجود في simpleicons.org يعمل أيضاً.
+- المنصات التي لها أيقونة: `youtube`, `instagram`, `tiktok`, `x`, `facebook`, `telegram`, `whatsapp`, `github`، وأيضاً `email` (مع `mailto:`) و `phone` (مع `tel:`).
+- `handle` اختياري: النص الرمادي على يسار الزر. إن تركته يُؤخذ تلقائياً من الرابط (مثل `@electro_service0`).
+- عند تغيير اسم الحساب إلى `akeshlab` غيّر الرابط فقط، مثل `https://www.instagram.com/akeshlab/`.
 
-### تغيير الشعار أو الاسم أو اللون
-- `name` الاسم، `bio` النبذة، `avatar` مسار الشعار، `accent` لون التمييز (مثال `#f5c518`).
+### النبذة والشعار
+- `bio`: أسطر النبذة بالعربي، `bio_en`: السطر الإنجليزي.
+- `slogan` و `slogan_en`: الشعار أسفل الصفحة.
+- `logo`: ملف الشعار. كل نسخ الشعار في `assets/logo/` (استخدم نسخ `on-dark` لأن الخلفية داكنة).
+- ألوان وخطوط الهوية في `brand/tokens.css`.
 
 ### تنبيه
 إذا اختفت الروابط بعد التعديل، فغالباً هناك فاصلة ناقصة أو زائدة. الصق محتوى الملف في https://jsonlint.com للتحقق.
