@@ -77,7 +77,7 @@ shareBtn.addEventListener("click", async () => {
 });
 
 (window.AKL_DATA ? Promise.resolve(window.AKL_DATA) : fetch("links.json?t=" + Date.now(), { cache: "no-store" }).then(r => r.json()))
-  .then(render)
+  .then(d => { render(d); return equalizeLabels(); })
   .catch(err => {
     document.getElementById("links").textContent = "تعذر تحميل الروابط. تأكد من صحة ملف links.json";
     console.error(err);
@@ -92,3 +92,52 @@ document.addEventListener("touchend", e => {
   if (now - lastTouch < 300 && !e.target.closest("a, button")) e.preventDefault();
   lastTouch = now;
 }, { passive: false });
+
+// Make every platform name the same width (start and end lined up), the Arabic way:
+// stretch shorter names with kashida (ـ) between joining letters, then fine-tune the last few pixels.
+const NON_JOINING_LEFT = "اأإآدذرزوؤةءى";
+function isArabicLetter(c) { return /[ء-ي]/.test(c); }
+function kashidaSlots(word) {
+  const slots = [];
+  for (let i = 0; i < word.length - 1; i++)
+    if (isArabicLetter(word[i]) && !NON_JOINING_LEFT.includes(word[i]) && isArabicLetter(word[i + 1])) slots.push(i + 1);
+  return slots;
+}
+function stretchWord(word, n) {
+  const slots = kashidaSlots(word);
+  if (!slots.length || n <= 0) return word;
+  // prefer middle slots first
+  slots.sort((a, b) => Math.abs(a - word.length / 2) - Math.abs(b - word.length / 2));
+  const count = new Map();
+  for (let k = 0; k < n; k++) { const s = slots[k % slots.length]; count.set(s, (count.get(s) || 0) + 1); }
+  let out = "";
+  for (let i = 0; i < word.length; i++) out += "ـ".repeat(count.get(i) || 0) + word[i];
+  return out;
+}
+async function equalizeLabels() {
+  const labels = [...document.querySelectorAll(".socials .label")];
+  if (labels.length < 2) return;
+  try { await document.fonts.ready; } catch {}
+  labels.forEach(l => { l.textContent = l.dataset.text || (l.dataset.text = l.textContent); l.style.transform = ""; l.style.display = "inline-block"; l.style.width = "auto"; l.style.textAlignLast = ""; });
+  const width = l => l.getBoundingClientRect().width;
+  const target = Math.max(...labels.map(width));
+  for (const l of labels) {
+    const text = l.dataset.text;
+    const words = text.split(" ");
+    if (words.length > 1) { l.style.width = target + "px"; l.style.textAlignLast = "justify"; l.style.textAlign = "justify"; continue; }
+    let n = 0, best = text;
+    while (n < 40) {
+      const next = stretchWord(text, n + 1);
+      if (next === text) break;
+      l.textContent = next;
+      if (width(l) > target + 0.5) break;
+      best = next; n++;
+    }
+    l.textContent = best;
+    const w = width(l);
+    if (w > 0 && w < target) { l.style.transformOrigin = "right center"; l.style.transform = `scaleX(${target / w})`; }
+    l.style.width = "auto";
+  }
+  labels.forEach(l => { if (!l.style.textAlignLast) l.style.minWidth = "0"; });
+}
+let eqTimer; window.addEventListener("resize", () => { clearTimeout(eqTimer); eqTimer = setTimeout(equalizeLabels, 150); });
