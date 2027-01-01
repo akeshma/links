@@ -55,7 +55,7 @@ links/
 2. `app.js` يجلب `links.json?t=<timestamp>` مع `cache: "no-store"` حتى يظهر أي تعديل فوراً دون مسح ذاكرة المتصفح.
 3. الدالة `render()` تملأ: الشعار، النبذة، أزرار `socials`، وبطاقات `links` (مع `heading` كعنوان فاصل و`hidden` للإخفاء).
 4. أيقونات المنصات تُرسم بـ CSS mask (`--icon`) فتأخذ لون النص وتتحول للأصفر عند المرور.
-5. إن لم يُكتب `handle` يُستخرج اسم الحساب من آخر جزء في الرابط (`@electro_service0`)، أو من `mailto:`/`tel:`.
+5. إن لم يُكتب `handle` يُستخرج اسم الحساب من آخر جزء في الرابط (`@akeshlab`)، أو من `mailto:`/`tel:`.
 6. `equalizeLabels()` تجعل أسماء المنصات بعرض واحد بالطريقة العربية: تضيف كشيدة (ـ) بين الحروف المتصلة حتى أقرب عرض، ثم تضبط الفرق الأخير بـ `scaleX`. تُعاد عند تغيير حجم النافذة.
 7. زر المشاركة يستخدم `navigator.share` إن توفّر، وإلا ينسخ الرابط.
 8. في الجوال تُقفل خاصية التكبير (pinch و double-tap) لتتصرف الصفحة كتطبيق.
@@ -80,9 +80,9 @@ links/
 
 | المنصة | الرابط |
 |---|---|
-| يوتيوب | https://www.youtube.com/@electroservice |
-| إنستغرام | https://www.instagram.com/electro_service0/ |
-| تيك توك | https://www.tiktok.com/@electro_service00 |
+| يوتيوب | https://www.youtube.com/@akesh-lab |
+| إنستغرام | https://www.instagram.com/akeshlab/ |
+| تيك توك | https://www.tiktok.com/@akeshlab |
 | إكس | https://x.com/Electro_Servic0 |
 | محاكي استقرارية الشبكة | https://akeshma.github.io/grid-stability/ |
 
@@ -479,9 +479,9 @@ let eqTimer; window.addEventListener("resize", () => { clearTimeout(eqTimer); eq
   "bio_en": "Power • Electronics • Arduino • ESP32 🔧",
 
   "socials": [
-    { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@electroservice" },
-    { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/electro_service0/" },
-    { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@electro_service00" },
+    { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@akesh-lab" },
+    { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/akeshlab/" },
+    { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@akeshlab" },
     { "platform": "x",         "label": "إكس",      "url": "https://x.com/Electro_Servic0" }
   ],
 
@@ -629,7 +629,7 @@ let eqTimer; window.addEventListener("resize", () => { clearTimeout(eqTimer); eq
 ```
 
 - المنصات التي لها أيقونة: `youtube`, `instagram`, `tiktok`, `x`, `facebook`, `telegram`, `whatsapp`, `github`، وأيضاً `email` (مع `mailto:`) و `phone` (مع `tel:`).
-- `handle` اختياري: النص الرمادي على يسار الزر. إن تركته يُؤخذ تلقائياً من الرابط (مثل `@electro_service0`).
+- `handle` اختياري: النص الرمادي على يسار الزر. إن تركته يُؤخذ تلقائياً من الرابط (مثل `@akeshlab`).
 - عند تغيير اسم الحساب إلى `akeshlab` غيّر الرابط فقط، مثل `https://www.instagram.com/akeshlab/`.
 
 ### النبذة والشعار

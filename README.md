@@ -27,7 +27,7 @@
 ```
 
 - المنصات التي لها أيقونة: `youtube`, `instagram`, `tiktok`, `x`, `facebook`, `telegram`, `whatsapp`, `github`، وأيضاً `email` (مع `mailto:`) و `phone` (مع `tel:`).
-- `handle` اختياري: النص الرمادي على يسار الزر. إن تركته يُؤخذ تلقائياً من الرابط (مثل `@electro_service0`).
+- `handle` اختياري: النص الرمادي على يسار الزر. إن تركته يُؤخذ تلقائياً من الرابط (مثل `@akeshlab`).
 - عند تغيير اسم الحساب إلى `akeshlab` غيّر الرابط فقط، مثل `https://www.instagram.com/akeshlab/`.
 
 ### النبذة والشعار

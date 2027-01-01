@@ -10,9 +10,9 @@
   "bio_en": "Power • Electronics • Arduino • ESP32 🔧",
 
   "socials": [
-    { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@electroservice" },
-    { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/electro_service0/" },
-    { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@electro_service00" },
+    { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@akesh-lab" },
+    { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/akeshlab/" },
+    { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@akeshlab" },
     { "platform": "x",         "label": "إكس",      "url": "https://x.com/Electro_Servic0" }
   ],
 
