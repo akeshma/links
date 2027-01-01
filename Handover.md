@@ -83,7 +83,7 @@ links/
 | يوتيوب | https://www.youtube.com/@akesh-lab |
 | إنستغرام | https://www.instagram.com/akeshlab/ |
 | تيك توك | https://www.tiktok.com/@akeshlab |
-| إكس | https://x.com/Electro_Servic0 |
+| إكس | https://x.com/AkeshLab |
 | محاكي استقرارية الشبكة | https://akeshma.github.io/grid-stability/ |
 
 عند تغيير أسماء الحسابات إلى `akeshlab` يكفي تعديل الروابط في `links.json`.
@@ -482,7 +482,7 @@ let eqTimer; window.addEventListener("resize", () => { clearTimeout(eqTimer); eq
     { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@akesh-lab" },
     { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/akeshlab/" },
     { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@akeshlab" },
-    { "platform": "x",         "label": "إكس",      "url": "https://x.com/Electro_Servic0" }
+    { "platform": "x",         "label": "إكس",      "url": "https://x.com/AkeshLab" }
   ],
 
   "links": [

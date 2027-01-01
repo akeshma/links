@@ -13,7 +13,7 @@
     { "platform": "youtube",   "label": "يوتيوب",   "url": "https://www.youtube.com/@akesh-lab" },
     { "platform": "instagram", "label": "إنستغرام", "url": "https://www.instagram.com/akeshlab/" },
     { "platform": "tiktok",    "label": "تيك توك",  "url": "https://www.tiktok.com/@akeshlab" },
-    { "platform": "x",         "label": "إكس",      "url": "https://x.com/Electro_Servic0" }
+    { "platform": "x",         "label": "إكس",      "url": "https://x.com/AkeshLab" }
   ],
 
   "links": [
